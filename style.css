@@ -684,3 +684,57 @@ body, .nav, .footer, .hero-card, .login-card { color: var(--ink); }
   border: 1px solid #0b1220;
   color: #ffffff;
 }
+
+/* Research section layout and mobile fixes */
+.research-grid {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 20px;
+  align-items: start;
+}
+
+.research-main {
+  min-width: 0;
+}
+
+.research-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.research-actions .btn {
+  flex: 0 1 auto;
+  white-space: nowrap;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.research-stats {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .research-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .research-actions .btn {
+    width: 100%;
+  }
+
+  .research-side { order: 2; }
+  .research-main { order: 1; }
+}
