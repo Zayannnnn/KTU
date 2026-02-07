@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APJ Abdul Kalam Technological University - e-Governance Portal</title>
+  <link rel="icon" href="APJ_Abdul_Kalam_Technological_University_logo.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="APJ_Abdul_Kalam_Technological_University_logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Spectral:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <div class="pulse">
+        <span class="pulse-dot"></span>
+        <span>e-Gov Platform for APJ Abdul Kalam Technological University</span>
+      </div>
+      <div class="badge">Secure · Verified · 24/7</div>
+    </div>
+  </div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="logo">
+        <img src="APJ_Abdul_Kalam_Technological_University_logo.png" alt="KTU Logo" class="logo-img" />
+        <div>
+          <div style="font-size: 16px; font-weight: 700;">APJ Abdul Kalam Technological University</div>
+          <div style="font-size: 12px; color: var(--muted);">e-Governance Portal</div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#research">Research</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <label class="switch" title="Toggle dark mode">
+        <input id="theme-toggle-checkbox" type="checkbox" aria-label="Toggle dark mode" />
+        <span class="slider" aria-hidden="true"></span>
+      </label>
+    </div>
+  </header>
+
+  <main class="hero" id="home">
+    <div class="container hero-grid">
+      <section class="hero-card">
+        <h1 class="hero-title">APJ Abdul Kalam Technological University e-Governance Portal</h1>
+        <p class="hero-sub">
+          Manage affiliations, admissions, academics, and institutional services in one secure portal designed for seamless collaboration between
+          university officials, colleges, and students.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="quick-start">Explore Services</button>
+          <button class="btn btn-outline" id="tour-button">Take a Quick Tour</button>
+        </div>
+
+        <div class="info-card" style="margin-top: 22px;">
+          <article class="feature" id="inst">
+            <div class="icon blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="6" y="7" width="2" height="2" fill="currentColor"/>
+                <rect x="10" y="7" width="2" height="2" fill="currentColor"/>
+                <rect x="14" y="7" width="2" height="2" fill="currentColor"/>
+                <rect x="6" y="11" width="2" height="2" fill="currentColor"/>
+                <rect x="10" y="11" width="2" height="2" fill="currentColor"/>
+                <rect x="14" y="11" width="2" height="2" fill="currentColor"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Institutions</h3>
+              <p>Affiliated colleges can manage admissions, student registration, payments, internal evaluations, and course offerings.</p>
+            </div>
+          </article>
+
+          <article class="feature" id="stud">
+            <div class="icon green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                <path d="M12 3l9 4-9 4-9-4 9-4z" fill="currentColor"/>
+                <path d="M12 11v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <path d="M7 16c0 1.5 2.5 3 5 3s5-1.5 5-3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Students</h3>
+              <p>Access personalized academic details, attendance, marks, earned credits, and downloadable grade sheets anytime.</p>
+            </div>
+          </article>
+
+          <article class="feature" id="uni">
+            <div class="icon amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                <path d="M3 10h18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <path d="M6 10v8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <path d="M10 10v8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <path d="M14 10v8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <path d="M18 10v8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <path d="M2 10l10-6 10 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              </svg>
+            </div>
+            <div>
+              <h3>University</h3>
+              <p>Administrators can configure programs, calendars, and clusters while ensuring communication with affiliated colleges.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <aside class="login-card">
+        <h2>Sign In</h2>
+        <p>Use your registered credentials to continue.</p>
+        <form id="login-form">
+          <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" placeholder="Enter username" required />
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter password" required />
+          </div>
+          <button class="btn btn-primary" type="submit">Login</button>
+          <div class="links">
+            <a href="#">Forgot password?</a>
+            <a href="#">Need help?</a>
+          </div>
+        </form>
+
+        <div class="stats">
+          <div class="stat">
+            <strong id="stat-institutions">0</strong>
+            <span>Institutions</span>
+          </div>
+          <div class="stat">
+            <strong id="stat-students">0</strong>
+            <span>Students</span>
+          </div>
+          <div class="stat">
+            <strong id="stat-services">0</strong>
+            <span>Services Online</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <section class="container" id="research" style="margin-top: 40px;">
+    <div class="hero-card">
+      <div class="research-grid">
+        <div class="research-main">
+          <h2 class="hero-title section-title" style="margin-bottom: 8px;">Research & Innovation</h2>
+          <p class="hero-sub" style="margin-bottom: 12px;">Track university research projects, submit compliance reports, and coordinate with innovation clusters from one dashboard.</p>
+
+          <div class="research-actions">
+            <button class="btn btn-primary">New Project</button>
+            <button class="btn btn-outline">Submit Report</button>
+            <button class="btn">Connect Cluster</button>
+          </div>
+
+          <div class="research-stats" style="margin-top:18px;">
+            <div class="stat small">
+              <strong>24</strong>
+              <span>Active Projects</span>
+            </div>
+            <div class="stat small">
+              <strong>8</strong>
+              <span>Innovation Clusters</span>
+            </div>
+            <div class="stat small">
+              <strong>12</strong>
+              <span>Pending Reports</span>
+            </div>
+          </div>
+
+          <h3 style="margin-top:20px; margin-bottom:12px; font-size:18px;">Recent Projects</h3>
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-meta">
+                <div class="chip">AI</div>
+                <div class="project-title">Smart Campus Energy Optimizer</div>
+              </div>
+              <p class="muted">Optimizing energy consumption across campus buildings using predictive models.</p>
+            </article>
+
+            <article class="project-card">
+              <div class="project-meta">
+                <div class="chip">Biotech</div>
+                <div class="project-title">Rapid Diagnostics Kit</div>
+              </div>
+              <p class="muted">Developing low-cost point-of-care diagnostics for rural clinics.</p>
+            </article>
+
+            <article class="project-card">
+              <div class="project-meta">
+                <div class="chip">Robotics</div>
+                <div class="project-title">Autonomous Lab Assistant</div>
+              </div>
+              <p class="muted">A mobile robotic assistant for repetitive lab workflows.</p>
+            </article>
+
+            <article class="project-card">
+              <div class="project-meta">
+                <div class="chip">Society</div>
+                <div class="project-title">Community Learning Hubs</div>
+              </div>
+              <p class="muted">Setting up local learning hubs to bridge skills gaps.</p>
+            </article>
+          </div>
+        </div>
+
+        <aside class="research-side">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <strong>Innovation Clusters</strong>
+            <a href="#" style="color:var(--brand);font-size:13px;">View all</a>
+          </div>
+          <ul class="cluster-list">
+            <li class="cluster-item">AI & Data Science <span class="muted">· 6 projects</span></li>
+            <li class="cluster-item">Clean Energy <span class="muted">· 4 projects</span></li>
+            <li class="cluster-item">Health Tech <span class="muted">· 3 projects</span></li>
+            <li class="cluster-item">Agritech <span class="muted">· 2 projects</span></li>
+          </ul>
+
+          <div style="margin-top:18px;">
+            <button class="btn btn-primary" style="width:100%;">Submit Compliance Report</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="faq" style="margin-top: 24px;">
+    <div class="hero-card">
+      <h2 class="hero-title section-title" style="margin-bottom: 8px;">Frequently Asked Questions</h2>
+      <p class="hero-sub" style="margin-bottom: 0;">Need help? Contact the university support desk or consult the quick-start guides for new institutions and students.</p>
+    </div>
+  </section>
+
+  <section class="container" id="contact" style="margin-top: 24px;">
+    <div class="hero-card">
+      <h2 class="hero-title section-title" style="margin-bottom: 8px;">Contact Us</h2>
+      <p class="hero-sub" style="margin-bottom: 0;">Support: support@ktu.edu.in · Helpline: +91 471 123 4567</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div>Copyright © APJ Abdul Kalam Technological University 2014.</div>
+      <div>Portal Status: <span style="color: #86efac; font-weight: 600;">Operational</span></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
