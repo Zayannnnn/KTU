@@ -2,6 +2,8 @@
   --bg: radial-gradient(circle at top left, #eef2ff 0%, #f8fafc 45%, #f5f6fb 100%);
   --ink: #111827;
   --muted: #6b7280;
+  --topbar-bg: #0f172a;
+  --topbar-fg: #e2e8f0;
   --brand: #2b6cb0;
   --brand-2: #0ea5e9;
   --accent: #22c55e;
@@ -29,8 +31,8 @@ a { color: inherit; text-decoration: none; }
 }
 
 .topbar {
-  background: #0f172a;
-  color: #e2e8f0;
+  background: var(--topbar-bg);
+  color: var(--topbar-fg);
   font-size: 14px;
   padding: 8px 0;
 }
@@ -43,9 +45,9 @@ a { color: inherit; text-decoration: none; }
 }
 
 .badge {
-  background: rgba(56, 189, 248, 0.2);
-  color: #bae6fd;
-  border: 1px solid rgba(56, 189, 248, 0.3);
+  background: rgba(56, 189, 248, 0.16);
+  color: var(--brand-2);
+  border: 1px solid rgba(56, 189, 248, 0.24);
   padding: 4px 10px;
   border-radius: 999px;
   font-weight: 600;
@@ -120,6 +122,8 @@ a { color: inherit; text-decoration: none; }
   --bg: #000000;
   --ink: #ffffff;
   --muted: #bfcad6;
+  --topbar-bg: #07121b;
+  --topbar-fg: #e6eef8;
   --brand: #60a5fa;
   --brand-2: #38bdf8;
   --accent: #34d399;
@@ -223,8 +227,8 @@ body, .hero-card, .login-card, .feature, .project-card, .stat, .footer {
   box-shadow: inset 0 2px 4px rgba(15,23,42,0.08), 0 0 12px rgba(59,130,246,0.4);
 }
 
-/* Ensure text colors flip solidly for highest contrast */
-body, .nav, .topbar, .footer, .hero-card, .login-card { color: var(--ink); }
+/* Ensure text colors flip solidly for highest contrast (exclude topbar which uses its own variables) */
+body, .nav, .footer, .hero-card, .login-card { color: var(--ink); }
 
 .nav-links a {
   padding: 6px 12px;
